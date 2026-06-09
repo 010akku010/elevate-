@@ -1,0 +1,19 @@
+const input = [[1,2,3,4], [5,6,7,8], [10,4,2,1], [1], [-10, 8]]
+let output = [];
+for(let i = 0; i<input.length;i++)
+{
+    let s = 0;
+    for(let j = 0; j<input[i].length;j++)
+    {
+        s += input[i][j];
+    }
+    if (s < 0)
+    {
+        output.push(0);
+    }
+    else
+    {
+        output.push(s);
+    }
+}
+console.log(output);
